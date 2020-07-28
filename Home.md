@@ -3,6 +3,9 @@ Last edited by Bruce C. Miller 1 year ago
 Server Setup Guide
 This guide is mostly a copy from the old guide on Google Code, with a few updates. Sections that still need to be reviewed/updated are marked.
 
+** Server Client - Game **
+[DOWNLOAD CLIENT](https://www.google.com/url?q=https%3A%2F%2Fwww.dropbox.com%2Fs%2Fpf0lvxigkrvs9gm%2FLineage%2520Resurrection%2520Installer.exe%3Fdl%3D1&sa=D&sntz=1&usg=AFQjCNHqx-DkpRI8iruLjQwKfov_PLIDmA)
+
 **Introduction**
 This document is a platform-independent guide to setting up and installing your own local instance of the l1j-en Lineage server.
 
