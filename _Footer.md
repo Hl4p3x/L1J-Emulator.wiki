@@ -1,0 +1,1 @@
+https://code.l1j.org/l1j/classic/-/wikis/home
